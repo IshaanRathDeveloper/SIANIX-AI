@@ -1,4 +1,6 @@
+fastapi
+uvicorn[standard]
 groq
-gradio
 requests
 firebase-admin
+pydantic[email]
