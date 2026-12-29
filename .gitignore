@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# SIANIX AI secrets
+.env.*
+!.env.example
+secrets.json
+serviceAccountKey.json
+firebase-credentials.json
+
+# Temporary files
+*.log
